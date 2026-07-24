@@ -1,0 +1,30 @@
+# External third-party repo (Section 12: must not be edited, and per 16.5
+# must not be committed — students/evaluators clone this themselves)
+external/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE (keep launch.json so the run configuration ships with the repo)
+.vscode/
+!.vscode/launch.json
+*.swp
+
+# Logs and other runtime cruft
+*.log
